@@ -1,0 +1,68 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ===== Python ビルド成果物 =====
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# ===== Poetry / 仮想環境 =====
+.venv/
+venv/
+env/
+ENV/
+.python-version
+# poetry.lock はコミット対象なので無視しない
+
+# ===== テスト・型チェック・lint キャッシュ =====
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pytype/
+
+# ===== PyQt6 関連 =====
+*.qmlc
+*.jsc
+
+# ===== ログ =====
+*.log
+
+# ===== IDE / エディタ =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*~
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 環境変数・ローカル設定 =====
+.env
+.env.local
+.env.*.local
+*.local
+
+# ===== AI ツール作業領域 =====
+# .ai/planning/ は計画履歴としてコミット対象に含めるため無視しない
+.ai/pipeline/
+.ai/cache/
+.ai/tmp/
